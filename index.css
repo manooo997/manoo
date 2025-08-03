@@ -1,0 +1,107 @@
+    body {
+        background: linear-gradient(135deg, #ffb6ea 0%, #ff61a6 100%);
+        color: #fff;
+        font-family: 'Segoe UI', sans-serif;
+    }
+    .navbar {
+        background: rgba(255, 105, 180, 0.95);
+    }
+    .navbar-brand, .nav-link {
+        color: #fff !important;
+        font-weight: 500;
+    }
+    .nav-link:hover {
+        color: #ffb6ea !important;
+        text-shadow: 0 0 8px #ffb6ea;
+    }
+    .main-section {
+        padding: 60px 0 40px 0;
+        text-align: center;
+    }
+    .main-section img {
+        width: 180px;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 5px solid #ffb6ea;
+        margin-bottom: 20px;
+        transition: transform 0.3s;
+        box-shadow: 0 0 24px #ff61a666;
+    }
+    .main-section img:hover {
+        transform: scale(1.05) rotate(-2deg);
+        box-shadow: 0 0 32px #ffb6eacc;
+    }
+    h1 {
+        font-size: 2.8rem;
+        font-weight: 700;
+        letter-spacing: 2px;
+        color: #ff61a6;
+        text-shadow: 0 2px 12px #0002;
+    }
+    .section-title {
+        color: #ffb6ea;
+        margin-bottom: 30px;
+        font-weight: 600;
+        letter-spacing: 1px;
+        text-shadow: 0 2px 12px #0002;
+    }
+    .progress {
+        height: 25px;
+        background: #ffe4f7;
+        border-radius: 20px;
+        overflow: hidden;
+    }
+    .progress-bar {
+        font-weight: 600;
+        color: #222;
+        background: linear-gradient(90deg, #ff61a6 0%, #ffb6ea 100%);
+        box-shadow: 0 2px 8px #ffb6ea33;
+    }
+    .card {
+        background: linear-gradient(135deg, #ffb6ea 0%, #ff61a6 100%);
+        color: #fff;
+        border: none;
+        transition: transform 0.3s, box-shadow 0.3s;
+        box-shadow: 0 4px 24px #ffb6ea33;
+        border-radius: 18px;
+    }
+    .card:hover {
+        transform: translateY(-8px) scale(1.03);
+        box-shadow: 0 8px 32px #ffb6ea99;
+    }
+    .footer {
+        background: #ff61a6;
+        color: #fff;
+        padding: 20px 0;
+        text-align: center;
+        margin-top: 40px;
+        letter-spacing: 1px;
+    }
+    .btn-custom {
+        background: linear-gradient(90deg, #ff61a6 0%, #ffb6ea 100%);
+        color: #fff;
+        font-weight: 600;
+        border: none;
+        border-radius: 30px;
+        box-shadow: 0 2px 8px #ffb6ea33;
+        transition: background 0.3s, color 0.3s;
+    }
+    .btn-custom:hover {
+        background: #fff;
+        color: #ff61a6;
+    }
+    .list-group-item {
+        border: none;
+        background: transparent;
+        color: #fff;
+    }
+    @media (max-width: 767px) {
+        .main-section img {
+            width: 120px;
+            height: 120px;
+        }
+        h1 {
+            font-size: 2rem;
+        }
+    }
